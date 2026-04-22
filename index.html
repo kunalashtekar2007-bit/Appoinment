@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Saideep Hospital</title>
+    <style>
+        body {
+            font-family: Arial;
+            margin: 0;
+            background: #f4f4f4;
+        }
+
+        header {
+            background: #0077b6;
+            color: white;
+            padding: 15px;
+            text-align: center;
+        }
+
+        .doctors {
+            display: flex;
+            justify-content: space-around;
+            padding: 20px;
+            flex-wrap: wrap;
+        }
+
+        .doctor {
+            background: white;
+            padding: 10px;
+            margin: 10px;
+            border-radius: 10px;
+            text-align: center;
+            width: 200px;
+        }
+
+        .doctor img {
+            width: 100%;
+            border-radius: 10px;
+        }
+
+        .btn {
+            display: block;
+            width: 200px;
+            margin: 20px auto;
+            padding: 10px;
+            background: green;
+            color: white;
+            text-align: center;
+            text-decoration: none;
+            border-radius: 5px;
+        }
+
+        .form-container {
+            display: none;
+            background: white;
+            padding: 20px;
+            margin: 20px;
+            border-radius: 10px;
+        }
+
+        input, select {
+            width: 100%;
+            padding: 10px;
+            margin: 5px 0;
+        }
+
+        button {
+            padding: 10px;
+            background: blue;
+            color: white;
+            border: none;
+        }
+    </style>
+
+    <script>
+        function openForm() {
+            document.getElementById("form").style.display = "block";
+        }
+    </script>
+</head>
+
+<body>
+
+<header>
+    <h1>Saideep Hospital</h1>
+</header>
+
+<h2 style="text-align:center;">Our Doctors</h2>
+
+<div class="doctors">
+
+    <div class="doctor">
+        <img src="https://randomuser.me/api/portraits/men/1.jpg">
+        <h3>Dr. Ramesh</h3>
+        <p>Dermatologist</p>
+    </div>
+
+    <div class="doctor">
+        <img src="https://randomuser.me/api/portraits/men/2.jpg">
+        <h3>Dr. Ganesh</h3>
+        <p>Orthopedic</p>
+    </div>
+
+    <div class="doctor">
+        <img src="https://randomuser.me/api/portraits/men/3.jpg">
+        <h3>Dr. Suresh</h3>
+        <p>Dentist</p>
+    </div>
+
+    <div class="doctor">
+        <img src="https://randomuser.me/api/portraits/men/4.jpg">
+        <h3>Dr. Rakesh</h3>
+        <p>Migraine Specialist</p>
+    </div>
+
+</div>
+
+<a href="#" class="btn" onclick="openForm()">Book Appointment</a>
+
+<div class="form-container" id="form">
+    <h2>Appointment Form</h2>
+
+    <form>
+        <input type="text" placeholder="Patient Name" required>
+        <input type="number" placeholder="Age" required>
+        <input type="text" placeholder="Contact Number" required>
+
+        <label>Time Slot</label>
+        <input type="time" required>
+
+        <label>Gender</label>
+        <select>
+            <option>Male</option>
+            <option>Female</option>
+        </select>
+
+        <label>Blood Group</label>
+        <select>
+            <option>A+</option>
+            <option>B+</option>
+            <option>O+</option>
+            <option>AB+</option>
+        </select>
+
+        <label>Select Doctor</label>
+        <select>
+            <option>Dr. Ramesh (Dermatologist)</option>
+            <option>Dr. Ganesh (Ortho)</option>
+            <option>Dr. Suresh (Dentist)</option>
+            <option>Dr. Rakesh (Migraine)</option>
+        </select>
+
+        <button type="submit">Submit</button>
+    </form>
+</div>
+
+</body>
+</html>
